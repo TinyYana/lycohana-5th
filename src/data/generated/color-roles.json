@@ -21,7 +21,7 @@
     "id": "role-orange",
     "name": "橘色",
     "color": "#FDB5AD",
-    "memberCount": 119
+    "memberCount": 120
   },
   {
     "id": "role-gray",
@@ -33,12 +33,12 @@
     "id": "role-green",
     "name": "綠色",
     "color": "#369876",
-    "memberCount": 61
+    "memberCount": 60
   },
   {
     "id": "role-soft-yellow",
     "name": "淺黃",
     "color": "#D2E587",
-    "memberCount": 38
+    "memberCount": 37
   }
 ]
