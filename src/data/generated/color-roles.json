@@ -3,7 +3,7 @@
     "id": "role-mist-rose",
     "name": "霧玫瑰",
     "color": "#EBDAE0",
-    "memberCount": 426
+    "memberCount": 425
   },
   {
     "id": "role-blue",
@@ -15,7 +15,7 @@
     "id": "role-silver",
     "name": "銀色",
     "color": "#AEAEAE",
-    "memberCount": 169
+    "memberCount": 168
   },
   {
     "id": "role-orange",
@@ -39,6 +39,6 @@
     "id": "role-soft-yellow",
     "name": "淺黃",
     "color": "#D2E587",
-    "memberCount": 38
+    "memberCount": 39
   }
 ]
